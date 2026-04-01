@@ -1,0 +1,18 @@
+# cpu-only PyTorch stack
+torch==2.11.0
+torchvision==0.18.1
+torchaudio==2.0.2
+
+# backend
+fastapi==0.111.1
+uvicorn==0.26.1
+
+# embeddings + vector DB
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+
+# data handling
+pandas==2.1.1
+
+# llama inference
+llama-cpp-python==0.1.90

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and runtime files
+*.log
+*.pid
+
+# Environment and local config
+.env
+.env.*
+
+# # TypeScript / Node artifacts (if used later)
+# node_modules/
+# *.tsbuildinfo
+
+# Frontend sourcemaps
+ui/*.map
+
+# Local model binaries
+model/*.gguf
+model/*.bin
+model/*.safetensors
+
+# Notebook and tool caches
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
